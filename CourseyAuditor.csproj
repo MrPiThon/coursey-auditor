@@ -10,7 +10,7 @@
     <ItemGroup>
         <Folder Include="src\CourseyAuditor\Checks\"/>
         <Folder Include="src\CourseyAuditor\Cli\"/>
-        <Folder Include="src\CourseyAuditor\Infastructure\"/>
+        <Folder Include="src\CourseyAuditor\Infrastructure\"/>
         <Folder Include="tests\CourseyAuditor\Checks\Tests\"/>
         <Folder Include="tests\CourseyAuditor\Core\Tests\"/>
     </ItemGroup>

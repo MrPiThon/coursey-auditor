@@ -39,3 +39,4 @@ A modular **C#/.NET CLI** that crawls a website (within safe limits), runs a set
 ### Audit a site
 ```bash
 coursey-audit audit https://example.com --depth 2 --max-pages 50 --out ./reports
+
