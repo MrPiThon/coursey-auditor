@@ -9,13 +9,13 @@
 
     <ItemGroup>
         <Folder Include="src\CourseyAuditor\Checks\"/>
-        <Folder Include="src\CourseyAuditor\Cli\"/>
         <Folder Include="src\CourseyAuditor\Infrastructure\"/>
         <Folder Include="tests\CourseyAuditor\Checks\Tests\"/>
         <Folder Include="tests\CourseyAuditor\Core\Tests\"/>
     </ItemGroup>
 
     <ItemGroup>
+        <PackageReference Include="AngleSharp" Version="1.4.1-beta.506"/>
         <PackageReference Include="Spectre.Console" Version="0.54.0"/>
         <PackageReference Include="Spectre.Console.Cli" Version="0.53.1"/>
     </ItemGroup>

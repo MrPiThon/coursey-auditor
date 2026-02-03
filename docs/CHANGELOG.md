@@ -9,5 +9,10 @@ This project also uses [Conventional Commits](https://www.conventionalcommits.or
 
 ## [Unreleased]
 
-- v0.0.1 Project setup
-- v0.0.1 GitHub created, with README.md
+### Added
+
+- CLI scaffolding for `AuditCommand` and `AuditCommandSettings`.
+
+### Changed
+
+- Renamed `Infastructure` to `Infrastructure` in the source tree and project file.
